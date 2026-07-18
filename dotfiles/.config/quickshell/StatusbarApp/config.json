@@ -18,6 +18,11 @@ The dock (ml4w-dock) follows the same file through its theme.opacityFile.
 clock.fixedDate: set to a date as "yyyy-MM-dd" (e.g. "2026-12-24") to show
 that date in the bar instead of today's (formatted with clock.dateFormat).
 The time stays live. Leave empty to show the current date.
+
+bar.monitors controls which monitors get a bar:
+  []                  - first monitor only (default)
+  ["all"]              - every connected monitor
+  ["DP-1", "HDMI-A-1"] - an explicit list of monitor names (see `hyprctl monitors`)
 */
 {
     "bar": {
@@ -26,7 +31,8 @@ The time stays live. Leave empty to show the current date.
         "enabled": true,
         "alwaysExpanded": true,
         "autohide": false,
-        "hideDelay": 400
+        "hideDelay": 400,
+        "monitors": []
     },
     "pill": {
         "collapsedWidth": 0,
