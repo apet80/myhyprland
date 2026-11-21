@@ -5,6 +5,9 @@ hl.window_rule({
     monitor     = "DP-2",
     content     = "game",
     fullscreen  = true,
+    -- Native-Wayland Proton games request fullscreen on a specific output,
+    -- which would pull them off special:games onto that monitor's workspace.
+    suppress_event = "fullscreenoutput",
     immediate   = true,
     no_blur     = true,
     no_anim     = true,
